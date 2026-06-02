@@ -15,6 +15,7 @@ datasource db {
 
 model Video {
     id             String   @id @default(cuid())
+    userId         String   @default("")
     title          String
     description    String?
     publicId       String
